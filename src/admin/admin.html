@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="admin.css">
+    <title>School Scheduler Admin</title>
+</head>
+<body>
+    <nav>
+        <h1>COMPUTER ENGINEERING</h1>
+        <button onclick="goToSite('log.html')">Login As Admin</button>
+    </nav>
+    <!-- Countdown for confirmation -->
+    <div class="count">
+        <h1>COUNTDOWN TO NEXT CLASS</h1>
+        <div class="timer">
+            <div class="tim">
+                <span>00</span>
+                <p>days</p>
+            </div>
+            <div class="tim">
+                <p style="font-size: 3rem;">:</p>
+            </div>
+            <div class="tim">
+                <span>00</span>
+                <p>hours</p>
+            </div>
+            <div class="tim">
+                <p style="font-size: 3rem;">:</p>
+            </div>
+            <div class="tim">
+                <span>00</span>
+                <p>minutes</p>
+            </div>
+            <div class="tim">
+                <p style="font-size: 3rem;">:</p>
+            </div>
+            <div class="tim">
+                <span>00</span>
+                <p>seconds</p>
+            </div>
+        </div>
+    </div>
+
+    <h1>Good <span id="time">Morning,</span> <span id="name">Kaycee</span></h1>
+    <div class="form-scheduler">
+        <div class="updates">
+            <label>Updates</label>
+            <textarea name="" id="" cols="30" rows="10" placeholder="Enter your updates"></textarea>
+            <button type="submit">Post</button>
+        </div>
+
+        <div class="reg">
+            <label>Timetable</label>
+            <input type="file">
+            <button type="submit">Upload</button>
+        </div>
+
+        <div class="nxt-class">
+            <label>Schedule for next class</label>
+            <input type="date">
+            <button type="submit">Schedule</button>
+        </div>
+
+        <div class="ass">
+            <label>Assignment</label>
+            <input type="file">
+            <button>Upload</button>
+        </div>
+
+        <div class="note">
+            <label>Notes and Slides</label>
+            <input type="file">
+            <button>Upload</button>
+        </div>
+    </div>
+    <script src="admin.js"></script>
+</body>
+</html>
